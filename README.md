@@ -556,6 +556,7 @@ Test the application using these pre-configured accounts:
 | Role | Email | Password | Access Level |
 |------|-------|----------|--------------|
 | **Admin** | `admin@hostel.com` | `admin123` | Full system control |
+| **Warden** | `warden@hostel.com` | `Warden@123` | Dashboard only |
 | **Staff** | `ravi@hostel.com` | `Staff@123` | Complaint management |
 | **Staff** | `priya@hostel.com` | `Staff@123` | Complaint management |
 | **Student** | `arjun@hostel.com` | `admin123` | Submit & track complaints |
